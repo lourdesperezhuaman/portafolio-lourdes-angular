@@ -19,6 +19,26 @@
     line-height: 1.8;
 }
 
+/* Botón para alternar formulario */
+.btn-alternar {
+    background: white;
+    color: #667eea;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.btn-alternar:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
 /* Formulario de contacto */
 .contact-form-section {
     margin-bottom: 4rem;
@@ -26,6 +46,10 @@
 
 .contact-form {
     max-width: 700px;
+    background: #f8f9fa;
+    padding: 2rem;
+    border-radius: 15px;
+    border: 1px solid #e9ecef;
 }
 
 .form-row {
@@ -72,6 +96,29 @@
     min-height: 120px;
 }
 
+/* Vista previa del texto en tiempo real */
+.text-preview {
+    color: #667eea;
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+    font-weight: 500;
+    display: block;
+}
+
+/* Contador de caracteres */
+.contador-caracteres {
+    display: block;
+    color: #666;
+    font-size: 0.85rem;
+    margin-top: 0.5rem;
+    text-align: right;
+}
+
+.contador-caracteres span {
+    color: #28a745;
+    font-weight: 600;
+}
+
 .form-actions {
     display: flex;
     gap: 1rem;
@@ -90,14 +137,18 @@
 }
 
 .form-submit {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
     color: white;
     box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
 }
 
-.form-submit:hover {
+.form-submit:hover:not(:disabled) {
     transform: translateY(-2px);
     box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+.form-submit:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
 }
 
 .form-reset {
@@ -108,6 +159,56 @@
 .form-reset:hover {
     background: #5a6268;
     transform: translateY(-2px);
+}
+
+/* Mensaje de éxito */
+.mensaje-exito {
+    margin-bottom: 4rem;
+}
+
+.exito-contenido {
+    background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+    padding: 3rem;
+    border-radius: 15px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 8px 25px rgba(40, 167, 69, 0.3);
+}
+
+.exito-icon {
+    font-size: 5rem;
+    margin-bottom: 1rem;
+}
+
+.exito-titulo {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.exito-texto {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+    opacity: 0.95;
+}
+
+.btn-volver {
+    background: white;
+    color: #28a745;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.btn-volver:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
 }
 
 /* Información de contacto */
@@ -198,10 +299,7 @@
 
 .social-icon.facebook { color: #1877f2; }
 .social-icon.instagram { color: #e4405f; }
-.social-icon.linkedin { color: #0077b5; }
-.social-icon.github { color: #333; }
-.social-icon.youtube { color: #ff0000; }
-.social-icon.twitter { color: #1da1f2; }
+.social-icon.whatsapp { color: #25d366; }
 
 .social-name {
     font-size: 1.2rem;
@@ -214,37 +312,6 @@
     color: #666;
     font-size: 0.9rem;
     line-height: 1.4;
-}
-/* Efectos adicionales */
-.contact-form {
-    background: #f8f9fa;
-    padding: 2rem;
-    border-radius: 15px;
-    border: 1px solid #e9ecef;
-}
-
-.form-group:last-child {
-    margin-bottom: 0;
-}
-
-/* Estados de validación */
-.form-input:required:valid {
-    border-color: #28a745;
-}
-
-.form-input:required:invalid:not(:placeholder-shown) {
-    border-color: #dc3545;
-}
-
-.form-select:required:valid {
-    border-color: #28a745;
-}
-
-/* Placeholder styling */
-.form-input::placeholder,
-.form-textarea::placeholder {
-    color: #adb5bd;
-    opacity: 1;
 }
 
 .contact-item {
@@ -289,4 +356,12 @@
 .time {
     color: #667eea;
     font-size: 0.9rem;
+}
+
+.section-title {
+    font-size: 2rem;
+    color: #2c3e50;
+    margin-bottom: 2rem;
+    font-weight: 700;
+    text-align: center;
 }

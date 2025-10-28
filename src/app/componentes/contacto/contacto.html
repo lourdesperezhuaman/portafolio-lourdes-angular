@@ -7,6 +7,7 @@
         </div>
     </div>
 </header>
+
 <div class="content-wrapper">
     <aside class="aside">
         <div class="aside-section">
@@ -48,6 +49,7 @@
             </ul>
         </div>
     </aside>
+    
     <main class="main">
         <section class="hero">
             <h2 class="hero-title">¡Me encantaría escuchar de ti!</h2>
@@ -58,28 +60,67 @@
             <p class="hero-text">
                 Completa el formulario de abajo o utiliza cualquiera de mis datos de contacto.
             </p>
+
+            <!-- Event binding (click) para alternar formulario -->
+            <button (click)="alternarSeccion()" class="btn-alternar">
+                {{ mostrarFormulario ? 'Ocultar Formulario' : 'Mostrar Formulario' }}
+            </button>
         </section>
-        <section class="contact-form-section">
+
+        <!-- *ngIf para mostrar/ocultar formulario -->
+        <section class="contact-form-section" *ngIf="mostrarFormulario && !formularioEnviado">
             <h3 class="section-title">Formulario de Contacto</h3>
-            <form class="contact-form" action="#" method="post">
+            
+            <form class="contact-form">
                 <div class="form-row">
                     <div class="form-group">
                         <label for="nombre" class="form-label">Nombre Completo *</label>
-                        <input type="text" id="nombre" name="nombre" class="form-input" required>
+                        <!-- Two-way binding [(ngModel)] -->
+                        <input 
+                            type="text" 
+                            id="nombre" 
+                            name="nombre" 
+                            class="form-input"
+                            [(ngModel)]="nombre"
+                            placeholder="Escribe tu nombre">
+                        <!-- Muestra el nombre en tiempo real -->
+                        <small *ngIf="nombre" class="text-preview">Hola, {{ nombre }}! 👋</small>
                     </div>
+                    
                     <div class="form-group">
                         <label for="email" class="form-label">Correo Electrónico *</label>
-                        <input type="email" id="email" name="email" class="form-input" required>
+                        <!-- Two-way binding [(ngModel)] -->
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            class="form-input"
+                            [(ngModel)]="email"
+                            placeholder="tu@email.com">
                     </div>
                 </div>
+
                 <div class="form-row">
                     <div class="form-group">
                         <label for="telefono" class="form-label">Teléfono</label>
-                        <input type="tel" id="telefono" name="telefono" class="form-input">
+                        <!-- Two-way binding [(ngModel)] -->
+                        <input 
+                            type="tel" 
+                            id="telefono" 
+                            name="telefono" 
+                            class="form-input"
+                            [(ngModel)]="telefono"
+                            placeholder="+51 999 999 999">
                     </div>
+                    
                     <div class="form-group">
                         <label for="asunto" class="form-label">Asunto *</label>
-                        <select id="asunto" name="asunto" class="form-select" required>
+                        <!-- Two-way binding [(ngModel)] -->
+                        <select 
+                            id="asunto" 
+                            name="asunto" 
+                            class="form-select"
+                            [(ngModel)]="asunto">
                             <option value="">Selecciona un asunto</option>
                             <option value="consulta">Consulta General</option>
                             <option value="colaboracion">Propuesta de Colaboración</option>
@@ -89,17 +130,64 @@
                         </select>
                     </div>
                 </div>
+
                 <div class="form-group">
                     <label for="mensaje" class="form-label">Mensaje *</label>
-                    <textarea id="mensaje" name="mensaje" class="form-textarea" rows="6"
-                        placeholder="Escribe tu mensaje aquí..." required></textarea>
+                    <!-- Two-way binding [(ngModel)] + Event binding (input) -->
+                    <textarea 
+                        id="mensaje" 
+                        name="mensaje" 
+                        class="form-textarea" 
+                        rows="6"
+                        [(ngModel)]="mensaje"
+                        (input)="contarCaracteres()"
+                        placeholder="Escribe tu mensaje aquí..."></textarea>
+                    
+                    <!-- Contador de caracteres en tiempo real -->
+                    <small class="contador-caracteres">
+                        Caracteres: {{ contadorCaracteres }}
+                        <span *ngIf="contadorCaracteres > 200"> - ¡Excelente mensaje! 👍</span>
+                    </small>
                 </div>
+
                 <div class="form-actions">
-                    <button type="submit" class="form-submit">Enviar Mensaje</button>
-                    <button type="reset" class="form-reset">Limpiar Formulario</button>
+                    <!-- Event binding (click) + Property binding [style] + [disabled] -->
+                    <button 
+                        type="button"
+                        (click)="enviarFormulario()" 
+                        class="form-submit"
+                        [style.background]="colorBoton"
+                        [disabled]="botonDeshabilitado">
+                        Enviar Mensaje
+                    </button>
+                    
+                    <!-- Event binding (click) -->
+                    <button 
+                        type="button" 
+                        (click)="limpiarFormulario()" 
+                        class="form-reset">
+                        Limpiar Formulario
+                    </button>
                 </div>
             </form>
         </section>
+
+        <!-- Mensaje de confirmación cuando se envía el formulario -->
+        <section class="mensaje-exito" *ngIf="formularioEnviado">
+            <div class="exito-contenido">
+                <div class="exito-icon">✅</div>
+                <h3 class="exito-titulo">¡Mensaje Enviado con Éxito!</h3>
+                <p class="exito-texto">
+                    Gracias por contactarme, <strong>{{ nombre }}</strong>. 
+                    Responderé a tu correo <strong>{{ email }}</strong> lo antes posible.
+                </p>
+                <!-- Event binding (click) -->
+                <button (click)="volverAlFormulario()" class="btn-volver">
+                    Enviar Otro Mensaje
+                </button>
+            </div>
+        </section>
+
         <section class="contact-info-section">
             <h3 class="section-title">Otras Formas de Contacto</h3>
             <div class="contact-cards">
@@ -109,12 +197,14 @@
                     <p class="card-info">1004220231@unajma.edu.pe</p>
                     <p class="card-description">Respondo en menos de 24 horas</p>
                 </article>
+                
                 <article class="contact-card">
                     <div class="card-icon">📱</div>
                     <h4 class="card-title">Teléfono</h4>
                     <p class="card-info">+51 976 234 181</p>
                     <p class="card-description">Llamadas y WhatsApp</p>
                 </article>
+                
                 <article class="contact-card">
                     <div class="card-icon">📍</div>
                     <h4 class="card-title">Ubicación</h4>
@@ -123,6 +213,7 @@
                 </article>
             </div>
         </section>
+
         <section class="social-section">
             <h3 class="section-title">Sígueme en Redes Sociales</h3>
             <div class="social-grid">
@@ -131,11 +222,13 @@
                     <h4 class="social-name">Facebook</h4>
                     <p class="social-description">Actualizaciones y contenido personal</p>
                 </a>
+                
                 <a href="https://www.instagram.com/lourdesperezhuaman?igsh=ZWNkcWkxbHZvenNh" target="_blank" class="social-card">
                     <div class="social-icon instagram">📷</div>
                     <h4 class="social-name">Instagram</h4>
                     <p class="social-description">Fotografías y momentos especiales</p>
                 </a>
+                
                 <a href="https://wa.me/51976234181" target="_blank" class="social-card">
                     <div class="social-icon whatsapp">💬</div>
                     <h4 class="social-name">WhatsApp</h4>
