@@ -1,4 +1,3 @@
-<!-- materias-ciclo.component.html -->
 <section id="materias" class="universidad-section">
     <div class="section-header">
         <h2 class="section-title">📚 Materias del Ciclo</h2>
@@ -6,195 +5,43 @@
     </div>
 
     <div class="materias-grid">
-        <article class="materia-card programacion">
+        <!-- *ngFor para iterar sobre las materias del PADRE -->
+        <article *ngFor="let materia of materias" 
+                 class="materia-card"
+                 [ngClass]="materia.color">
+            
             <div class="materia-header">
-                <div class="materia-icon">💻</div>
+                <div class="materia-icon">{{ materia.icono }}</div>
                 <div class="materia-info">
-                    <h3 class="materia-nombre">Programación Web</h3>
+                    <h3 class="materia-nombre">{{ materia.nombre }}</h3>
                 </div>
             </div>
+            
             <div class="materia-detalles">
                 <div class="detalle">
                     <span class="detalle-label">Créditos:</span>
-                    <span class="detalle-valor">4</span>
+                    <span class="detalle-valor">{{ materia.creditos }}</span>
                 </div>
                 <div class="detalle">
                     <span class="detalle-label">Horas/semana:</span>
-                    <span class="detalle-valor">6</span>
+                    <span class="detalle-valor">{{ materia.horasSemana }}</span>
                 </div>
             </div>
-            <p class="materia-descripcion">
-                Desarrollo de aplicaciones web modernas con HTML, CSS, JavaScript y frameworks
-                actuales. Enfoque en diseño responsivo y mejores prácticas.
-            </p>
+            
+            <p class="materia-descripcion">{{ materia.descripcion }}</p>
+            
             <div class="materia-temas">
                 <h4 class="temas-titulo">Temas principales:</h4>
                 <div class="temas-tags">
-                    <span class="tag">HTML5</span>
-                    <span class="tag">CSS</span>
-                    <span class="tag">JavaScript</span>
+                    <!-- *ngFor para los temas -->
+                    <span *ngFor="let tema of materia.temas" class="tag">{{ tema }}</span>
                 </div>
             </div>
-        </article>
 
-        <article class="materia-card bd">
-            <div class="materia-header">
-                <div class="materia-icon">🗄️</div>
-                <div class="materia-info">
-                    <h3 class="materia-nombre">Base de Datos II</h3>
-                </div>
-            </div>
-            <div class="materia-detalles">
-                <div class="detalle">
-                    <span class="detalle-label">Créditos:</span>
-                    <span class="detalle-valor">4</span>
-                </div>
-                <div class="detalle">
-                    <span class="detalle-label">Horas/semana:</span>
-                    <span class="detalle-valor">6</span>
-                </div>
-            </div>
-            <p class="materia-descripcion">
-                Bases de datos avanzadas, optimización de consultas, transacciones,
-                administración y bases de datos NoSQL.
-            </p>
-            <div class="materia-temas">
-                <h4 class="temas-titulo">Temas principales:</h4>
-                <div class="temas-tags">
-                    <span class="tag">SQL Avanzado</span>
-                    <span class="tag">MongoDB</span>
-                    <span class="tag">Optimización</span>
-                    <span class="tag">PL/SQL</span>
-                </div>
-            </div>
-        </article>
-
-        <article class="materia-card redes">
-            <div class="materia-header">
-                <div class="materia-icon">🌐</div>
-                <div class="materia-info">
-                    <h3 class="materia-nombre">Sistemas de Información</h3>
-                </div>
-            </div>
-            <div class="materia-detalles">
-                <div class="detalle">
-                    <span class="detalle-label">Créditos:</span>
-                    <span class="detalle-valor">4</span>
-                </div>
-                <div class="detalle">
-                    <span class="detalle-label">Horas/semana:</span>
-                    <span class="detalle-valor">6</span>
-                </div>
-            </div>
-            <p class="materia-descripcion">
-                Análisis, diseño e implementación de sistemas de información empresariales.
-                Gestión de proyectos y metodologías de desarrollo.
-            </p>
-            <div class="materia-temas">
-                <h4 class="temas-titulo">Temas principales:</h4>
-                <div class="temas-tags">
-                    <span class="tag">UML</span>
-                    <span class="tag">Análisis</span>
-                    <span class="tag">Diseño</span>
-                    <span class="tag">ERP</span>
-                </div>
-            </div>
-        </article>
-
-        <article class="materia-card electivo">
-            <div class="materia-header">
-                <div class="materia-icon">🖥️</div>
-                <div class="materia-info">
-                    <h3 class="materia-nombre">Sistemas Operativos</h3>
-                </div>
-            </div>
-            <div class="materia-detalles">
-                <div class="detalle">
-                    <span class="detalle-label">Créditos:</span>
-                    <span class="detalle-valor">4</span>
-                </div>
-                <div class="detalle">
-                    <span class="detalle-label">Horas/semana:</span>
-                    <span class="detalle-valor">6</span>
-                </div>
-            </div>
-            <p class="materia-descripcion">
-                Fundamentos de sistemas operativos, gestión de procesos, memoria, archivos
-                y dispositivos. Trabajo con Linux y Windows.
-            </p>
-            <div class="materia-temas">
-                <h4 class="temas-titulo">Temas principales:</h4>
-                <div class="temas-tags">
-                    <span class="tag">Linux</span>
-                    <span class="tag">Procesos</span>
-                    <span class="tag">Memoria</span>
-                    <span class="tag">Shell</span>
-                </div>
-            </div>
-        </article>
-
-        <article class="materia-card programacion">
-            <div class="materia-header">
-                <div class="materia-icon">📐</div>
-                <div class="materia-info">
-                    <h3 class="materia-nombre">Ecuaciones Diferenciales</h3>
-                </div>
-            </div>
-            <div class="materia-detalles">
-                <div class="detalle">
-                    <span class="detalle-label">Créditos:</span>
-                    <span class="detalle-valor">4</span>
-                </div>
-                <div class="detalle">
-                    <span class="detalle-label">Horas/semana:</span>
-                    <span class="detalle-valor">4</span>
-                </div>
-            </div>
-            <p class="materia-descripcion">
-                Métodos de resolución de ecuaciones diferenciales ordinarias y aplicaciones
-                en modelamiento de sistemas y problemas de ingeniería.
-            </p>
-            <div class="materia-temas">
-                <h4 class="temas-titulo">Temas principales:</h4>
-                <div class="temas-tags">
-                    <span class="tag">EDO</span>
-                    <span class="tag">Laplace</span>
-                    <span class="tag">Series</span>
-                    <span class="tag">Modelamiento</span>
-                </div>
-            </div>
-        </article>
-
-        <article class="materia-card ia">
-            <div class="materia-header">
-                <div class="materia-icon">🚀</div>
-                <div class="materia-info">
-                    <h3 class="materia-nombre">Desarrollo Experimental e Innovación Tecnológica</h3>
-                </div>
-            </div>
-            <div class="materia-detalles">
-                <div class="detalle">
-                    <span class="detalle-label">Créditos:</span>
-                    <span class="detalle-valor">3</span>
-                </div>
-                <div class="detalle">
-                    <span class="detalle-label">Horas/semana:</span>
-                    <span class="detalle-valor">4</span>
-                </div>
-            </div>
-            <p class="materia-descripcion">
-                Innovación tecnológica, metodologías de investigación experimental y desarrollo
-                de proyectos tecnológicos aplicados.
-            </p>
-            <div class="materia-temas">
-                <h4 class="temas-titulo">Temas principales:</h4>
-                <div class="temas-tags">
-                    <span class="tag">Innovación</span>
-                    <span class="tag">I+D</span>
-                    <span class="tag">Proyectos</span>
-                    <span class="tag">Tecnología</span>
-                </div>
-            </div>
+            <!-- Event binding (click) -->
+            <button (click)="verDetalle(materia)" class="btn-detalle">
+                Ver más información
+            </button>
         </article>
     </div>
 </section>

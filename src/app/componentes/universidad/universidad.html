@@ -14,9 +14,9 @@
         <div class="aside-section">
             <h3 class="aside-title">Navegación</h3>
             <ul class="aside-list">
-                <li><a href="#horario" class="aside-link">Horario</a></li>
-                <li><a href="#materias" class="aside-link">Materias</a></li>
-                <li><a href="#rendimiento" class="aside-link">Rendimiento</a></li>
+                <li><a (click)="scroll('universidad')" class="aside-link">Horario</a></li>
+                <li><a (click)="scroll('materias')" class="aside-link">Materias</a></li>
+                <li><a (click)="scroll('rendimiento')" class="aside-link">Rendimiento</a></li>
             </ul>
         </div>
 
@@ -197,7 +197,7 @@
                 </table>
             </div>
         </section>
-        <app-materias-ciclo></app-materias-ciclo>
+        <app-materias-ciclo [materias]="materiasCiclo"></app-materias-ciclo>
         <app-rendimiento-academico></app-rendimiento-academico>
     </main>
 </div>
