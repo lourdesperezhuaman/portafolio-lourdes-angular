@@ -7,15 +7,16 @@
         </div>
     </div>
 </header>
+
 <div class="content-wrapper">
     <aside class="aside">
         <div class="aside-section">
             <h3 class="aside-title">Categorías</h3>
             <ul class="aside-list">
-            <li><a (click)="scroll('principales')" class="aside-link">Deportes Principales</a></li>
-            <li><a (click)="scroll('recreativos')" class="aside-link">Recreativos</a></li>
-            <li><a (click)="scroll('rutina')" class="aside-link">Mi Rutina</a></li>
-            <li><a (click)="scroll('logros')" class="aside-link">Logros</a></li>
+                <li><a (click)="scroll('principales')" class="aside-link">Deportes Principales</a></li>
+                <li><a (click)="scroll('recreativos')" class="aside-link">Recreativos</a></li>
+                <li><a (click)="scroll('rutina')" class="aside-link">Mi Rutina</a></li>
+                <li><a (click)="scroll('logros')" class="aside-link">Logros</a></li>
             </ul>
         </div>
         <div class="aside-section">
@@ -43,6 +44,7 @@
             </ul>
         </div>
     </aside>
+
     <main class="main">
         <section class="deportes-intro">
             <h2 class="intro-title">⚽ Mi Pasión por el Deporte</h2>
@@ -52,12 +54,21 @@
                 Aquí comparto los deportes que practico regularmente y cómo me mantienen activo y saludable.
             </p>
         </section>
-        <section id="principales" class="deporte-section">
+
+        <!-- LOADING - Se muestra mientras carga -->
+        <div *ngIf="cargando" class="loading-container">
+            <div class="spinner"></div>
+            <p class="loading-text">Cargando deportes...</p>
+        </div>
+
+        <!-- CONTENIDO - Se muestra cuando termina de cargar -->
+        <section id="principales" class="deporte-section" *ngIf="!cargando">
             <div class="section-header">
                 <h2 class="section-title">🏆 Deportes Principales</h2>
                 <div class="section-divider"></div>
                 <p class="section-descripcion">Los deportes que practico regularmente</p>
             </div>
+
             <div class="deportes-grid">
                 <article class="deporte-card destacado">
                     <div class="deporte-badge">⭐ Favorito</div>
@@ -105,6 +116,7 @@
                         </ul>
                     </div>
                 </article>
+
                 <article class="deporte-card">
                     <div class="deporte-header">
                         <div class="deporte-icon">🏀</div>
@@ -150,6 +162,7 @@
                         </ul>
                     </div>
                 </article>
+
                 <article class="deporte-card">
                     <div class="deporte-header">
                         <div class="deporte-icon">🏃</div>
@@ -197,7 +210,8 @@
                 </article>
             </div>
         </section>
-        <section id="recreativos" class="deporte-section">
+
+        <section id="recreativos" class="deporte-section" *ngIf="!cargando">
             <div class="section-header">
                 <h2 class="section-title">🎯 Deportes Recreativos</h2>
                 <div class="section-divider"></div>
@@ -242,7 +256,8 @@
                 </div>
             </div>
         </section>
-        <section id="rutina" class="deporte-section">
+
+        <section id="rutina" class="deporte-section" *ngIf="!cargando">
             <div class="section-header">
                 <h2 class="section-title">📅 Mi Rutina Semanal</h2>
                 <div class="section-divider"></div>
@@ -335,7 +350,8 @@
                 </div>
             </div>
         </section>
-        <section id="logros" class="deporte-section">
+
+        <section id="logros" class="deporte-section" *ngIf="!cargando">
             <div class="section-header">
                 <h2 class="section-title">🏅 Logros y Metas</h2>
                 <div class="section-divider"></div>
