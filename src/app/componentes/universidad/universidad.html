@@ -1,0 +1,203 @@
+<!-- universidad.component.html -->
+<header class="header">
+    <div class="header-container">
+        <img src="img/perfil.jpg" alt="Foto de perfil" class="header-profile">
+        <div class="header-info">
+            <h1 class="header-title">Mi Vida Universitaria</h1>
+            <p class="header-subtitle">Ingeniería de Sistemas - V Ciclo</p>
+        </div>
+    </div>
+</header>
+
+<div class="content-wrapper">
+    <aside class="aside">
+        <div class="aside-section">
+            <h3 class="aside-title">Navegación</h3>
+            <ul class="aside-list">
+                <li><a href="#horario" class="aside-link">Horario</a></li>
+                <li><a href="#materias" class="aside-link">Materias</a></li>
+                <li><a href="#rendimiento" class="aside-link">Rendimiento</a></li>
+            </ul>
+        </div>
+
+        <div class="aside-section">
+            <h3 class="aside-title">Información</h3>
+            <div class="info-box">
+                <div class="info-item">
+                    <span class="info-label">Carrera:</span>
+                    <span class="info-value">Ing. Sistemas</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Ciclo:</span>
+                    <span class="info-value">V Ciclo</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Promedio:</span>
+                    <span class="info-value">13</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Créditos:</span>
+                    <span class="info-value">120/200</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="aside-section">
+            <h3 class="aside-title">Enlaces Rápidos</h3>
+            <ul class="aside-list">
+                <li><a routerLink="/" class="aside-link">Volver al Inicio</a></li>
+                <li><a routerLink="/sobre-mi" class="aside-link">Ver Habilidades</a></li>
+            </ul>
+        </div>
+    </aside>
+
+    <main class="main">
+        <section class="universidad-intro">
+            <h2 class="intro-title">🎓 Mi Experiencia Universitaria</h2>
+            <p class="intro-text">
+                Actualmente curso el quinto ciclo de Ingeniería de Sistemas. Esta carrera me apasiona
+                porque combina lógica, creatividad y tecnología. Cada día aprendo algo nuevo que me
+                acerca más a mi objetivo de ser un desarrollador de software competente y ético.
+            </p>
+        </section>
+
+        <section id="horario" class="universidad-section">
+            <div class="section-header">
+                <h2 class="section-title">📅 Horario del Ciclo Actual</h2>
+                <div class="section-divider"></div>
+                <p class="section-descripcion">V Ciclo - 2025-I</p>
+            </div>
+
+            <div class="horario-container">
+                <table class="horario-table">
+                    <thead>
+                        <tr>
+                            <th class="hora-column">Hora</th>
+                            <th>Lunes</th>
+                            <th>Martes</th>
+                            <th>Miércoles</th>
+                            <th>Jueves</th>
+                            <th>Viernes</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="hora-cell">07:00 - 09:00</td>
+                            <td class="clase-cell programacion">
+                                <div class="clase-content">
+                                    <strong>Desarrollo Experimental e Innovación Tecnológica</strong>
+                                </div>
+                            </td>
+                            <td class="clase-cell bd">
+                                <div class="clase-content">
+                                    <strong>Base de Datos II</strong>
+                                </div>
+                            </td>
+                            <td class="clase-cell bd">
+                                <div class="clase-content">
+                                    <strong>Base de Datos II</strong>
+                                </div>
+                            </td>
+                            <td class="clase-cell bd">
+                                <div class="clase-content">
+                                    <strong>Base de Datos II</strong>
+                                </div>
+                            </td>
+                            <td class="clase-cell programacion">
+                                <div class="clase-content">
+                                    <strong>Desarrollo Experimental e Innovación Tecnológica</strong>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="hora-cell">09:00 - 11:00</td>
+                            <td class="vacio"></td>
+                            <td class="vacio"></td>
+                            <td class="clase-cell ia">
+                                <div class="clase-content">
+                                    <strong>Programación web</strong>
+                                </div>
+                            </td>
+                            <td class="clase-cell redes">
+                                <div class="clase-content">
+                                    <strong>Sistemas de Información</strong>
+                                </div>
+                            </td>
+                            <td class="clase-cell ia">
+                                <div class="clase-content">
+                                    <strong>Programación web</strong>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="hora-cell">11:00 - 13:00</td>
+                            <td class="clase-cell ia">
+                                <div class="clase-content">
+                                    <strong>Programación web</strong>
+                                </div>
+                            </td>
+                            <td class="vacio"></td>
+                            <td class="vacio"></td>
+                            <td class="vacio"></td>
+                            <td class="clase-cell redes">
+                                <div class="clase-content">
+                                    <strong>Sistemas de Información</strong>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="hora-cell">14:00 - 16:00</td>
+                            <td class="clase-cell programacion">
+                                <div class="clase-content">
+                                    <strong>Ecuaciones Diferenciales</strong>
+                                </div>
+                            </td>
+                            <td class="vacio"></td>
+                            <td class="vacio"></td>
+                            <td class="vacio"></td>
+                            <td class="clase-cell programacion">
+                                <div class="clase-content">
+                                    <strong>Ecuaciones Diferenciales</strong>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="hora-cell">16:00 - 18:00</td>
+                            <td class="vacio"></td>
+                            <td class="vacio"></td>
+                            <td class="clase-cell redes">
+                                <div class="clase-content">
+                                    <strong>Sistemas de Información</strong>
+                                </div>
+                            </td>
+                            <td class="vacio"></td>
+                            <td class="vacio"></td>
+                        </tr>
+                        <tr>
+                            <td class="hora-cell">18:00 - 20:00</td>
+                            <td class="clase-cell electivo">
+                                <div class="clase-content">
+                                    <strong>Sistemas Operativos</strong>
+                                </div>
+                            </td>
+                            <td class="clase-cell electivo">
+                                <div class="clase-content">
+                                    <strong>Sistemas Operativos</strong>
+                                </div>
+                            </td>
+                            <td class="vacio"></td>
+                            <td class="clase-cell electivo">
+                                <div class="clase-content">
+                                    <strong>Sistemas Operativos</strong>
+                                </div>
+                            </td>
+                            <td class="vacio"></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        <app-materias-ciclo></app-materias-ciclo>
+        <app-rendimiento-academico></app-rendimiento-academico>
+    </main>
+</div>

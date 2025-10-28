@@ -1,0 +1,233 @@
+<header class="header">
+    <div class="header-container">
+        <img src="img/perfil.jpg" alt="Foto de perfil" class="header-profile">
+        <div class="header-info">
+            <h1 class="header-title">Mis Comidas Favoritas</h1>
+            <p class="header-subtitle">Descubre los platillos que más disfruto</p>
+        </div>
+    </div>
+</header>
+<div class="content-wrapper">
+    <aside class="aside">
+        <div class="aside-section">
+            <h3 class="aside-title">Categorías</h3>
+            <ul class="aside-list">
+            <li><a (click)="scroll('desayunos')" class="aside-link">Desayunos</a></li>
+            <li><a (click)="scroll('almuerzos')" class="aside-link">Almuerzos</a></li>
+            <li><a (click)="scroll('cenas')" class="aside-link">Cenas</a></li>
+            <li><a (click)="scroll('postres')" class="aside-link">Postres</a></li>
+            <li><a (click)="scroll('bebidas')" class="aside-link">Bebidas</a></li>
+            </ul>
+        </div>
+        <div class="aside-section">
+            <h3 class="aside-title">Mi Top 3</h3>
+            <div class="top-item">
+                <span class="top-number">🥇</span>
+                <span class="top-text">Pizza Margarita</span>
+            </div>
+            <div class="top-item">
+                <span class="top-number">🥈</span>
+                <span class="top-text">Hamburguesa Clásica</span>
+            </div>
+            <div class="top-item">
+                <span class="top-number">🥉</span>
+                <span class="top-text">Sushi Variado</span>
+            </div>
+        </div>
+
+        <div class="aside-section">
+            <h3 class="aside-title">Enlaces Rápidos</h3>
+            <ul class="aside-list">
+                <li><a href="" class="aside-link">Volver al Inicio</a></li>
+                <li><a href="/hobbies" class="aside-link">Ver Hobbies</a></li>
+            </ul>
+        </div>
+    </aside>
+    <main class="main">
+        <section class="comidas-intro">
+            <h2 class="intro-title">🍽️ Mi Pasión por la Gastronomía</h2>
+            <p class="intro-text">
+                La comida es una de mis grandes pasiones. Me encanta explorar nuevos sabores, probar
+                platillos de diferentes culturas y, de vez en cuando, experimentar en la cocina.
+                Aquí comparto mis comidas favoritas organizadas por tipo de comida.
+            </p>
+        </section>
+        <section id="desayunos" class="comida-section">
+            <div class="section-header">
+                <h2 class="section-title">🌅 Desayunos</h2>
+                <div class="section-divider"></div>
+                <p class="section-descripcion">La mejor manera de comenzar el día</p>
+            </div>
+            <div class="comidas-grid">
+                <article class="comida-card">
+                    <div class="comida-icon">🥖</div>
+                    <h3 class="comida-nombre">Pan con Chicharrón</h3>
+                    <div class="comida-rating">⭐⭐⭐⭐⭐</div>
+                    <p class="comida-descripcion">
+                        Pan francés relleno con chicharrón de cerdo, camote frito y salsa criolla.
+                        Un desayuno criollo muy popular en Perú.
+                    </p>
+                    <div class="comida-tags">
+                        <span class="tag">Criollo</span>
+                        <span class="tag">Tradicional</span>
+                    </div>
+                </article>
+                <article class="comida-card">
+                    <div class="comida-icon">🍲</div>
+                    <h3 class="comida-nombre">Caldo de Gallina</h3>
+                    <div class="comida-rating">⭐⭐⭐⭐</div>
+                    <p class="comida-descripcion">
+                        Sopa nutritiva con gallina, fideos, huevo y hierbas. Perfecto para
+                        empezar el día con energía.
+                    </p>
+                    <div class="comida-tags">
+                        <span class="tag">Caliente</span>
+                        <span class="tag">Nutritivo</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section id="almuerzos" class="comida-section">
+            <div class="section-header">
+                <h2 class="section-title">🌞 Almuerzos</h2>
+                <div class="section-divider"></div>
+                <p class="section-descripcion">Platillos principales que me encantan</p>
+            </div>
+            <div class="comidas-grid">
+                <article class="comida-card destacada">
+                    <div class="comida-badge">⭐ Favorito</div>
+                    <div class="comida-icon">🥘</div>
+                    <h3 class="comida-nombre">Ceviche Peruano</h3>
+                    <div class="comida-rating">⭐⭐⭐⭐⭐</div>
+                    <p class="comida-descripcion">
+                        Pescado fresco marinado en limón, con cebolla morada, ají y cilantro.
+                        Acompañado de camote y cancha serrana.
+                    </p>
+                    <div class="comida-tags">
+                        <span class="tag">Marino</span>
+                        <span class="tag">Picante</span>
+                    </div>
+                </article>
+                <article class="comida-card destacada">
+                    <div class="comida-badge">⭐ Favorito</div>
+                    <div class="comida-icon">🍗</div>
+                    <h3 class="comida-nombre">Pollo a la Brasa</h3>
+                    <div class="comida-rating">⭐⭐⭐⭐⭐</div>
+                    <p class="comida-descripcion">
+                        Pollo asado al carbón con especias, acompañado de papas fritas y ensalada.
+                        Uno de los platos más queridos del Perú.
+                    </p>
+                    <div class="comida-tags">
+                        <span class="tag">Criollo</span>
+                        <span class="tag">Popular</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section id="cenas" class="comida-section">
+            <div class="section-header">
+                <h2 class="section-title">🌙 Cenas</h2>
+                <div class="section-divider"></div>
+                <p class="section-descripcion">Opciones ligeras para terminar el día</p>
+            </div>
+            <div class="comidas-grid">
+                <article class="comida-card">
+                    <div class="comida-icon">🥟</div>
+                    <h3 class="comida-nombre">Anticuchos</h3>
+                    <div class="comida-rating">⭐⭐⭐⭐</div>
+                    <p class="comida-descripcion">
+                        Brochetas de corazón de res marinadas en ají panca, servidas con papa y
+                        choclo. Una cena callejera clásica.
+                    </p>
+                    <div class="comida-tags">
+                        <span class="tag">Criollo</span>
+                        <span class="tag">Tradicional</span>
+                    </div>
+                </article>
+                <article class="comida-card">
+                    <div class="comida-icon">🌽</div>
+                    <h3 class="comida-nombre">Tamales</h3>
+                    <div class="comida-rating">⭐⭐⭐⭐</div>
+                    <p class="comida-descripcion">
+                        Masa de maíz rellena de carne y especias, envuelta en hojas de plátano o
+                        de maíz. Una cena ligera y sabrosa.
+                    </p>
+                    <div class="comida-tags">
+                        <span class="tag">Casero</span>
+                        <span class="tag">Típico</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section id="postres" class="comida-section">
+            <div class="section-header">
+                <h2 class="section-title">🍰 Postres</h2>
+                <div class="section-divider"></div>
+                <p class="section-descripcion">El toque dulce perfecto</p>
+            </div>
+            <div class="comidas-grid">
+                <article class="comida-card">
+                    <div class="comida-icon">🍮</div>
+                    <h3 class="comida-nombre">Arroz con Leche</h3>
+                    <div class="comida-rating">⭐⭐⭐⭐⭐</div>
+                    <p class="comida-descripcion">
+                        Postre tradicional a base de arroz, leche, canela y clavo de olor.
+                        Dulce y cremoso, ideal para después de comer.
+                    </p>
+                    <div class="comida-tags">
+                        <span class="tag">Tradicional</span>
+                        <span class="tag">Dulce</span>
+                    </div>
+                </article>
+                <article class="comida-card">
+                    <div class="comida-icon">🍩</div>
+                    <h3 class="comida-nombre">Picarones</h3>
+                    <div class="comida-rating">⭐⭐⭐⭐⭐</div>
+                    <p class="comida-descripcion">
+                        Anillos de masa de camote y zapallo fritos, bañados en miel de chancaca.
+                        Un postre criollo muy popular en ferias.
+                    </p>
+                    <div class="comida-tags">
+                        <span class="tag">Criollo</span>
+                        <span class="tag">Dulce</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section id="bebidas" class="comida-section">
+            <div class="section-header">
+                <h2 class="section-title">🥤 Bebidas</h2>
+                <div class="section-divider"></div>
+                <p class="section-descripcion">Para acompañar cualquier momento</p>
+            </div>
+            <div class="comidas-grid">
+                <article class="comida-card">
+                    <div class="comida-icon">🥤</div>
+                    <h3 class="comida-nombre">Chicha Morada</h3>
+                    <div class="comida-rating">⭐⭐⭐⭐⭐</div>
+                    <p class="comida-descripcion">
+                        Bebida refrescante hecha con maíz morado, piña, canela y clavo. Muy
+                        consumida en todo el país.
+                    </p>
+                    <div class="comida-tags">
+                        <span class="tag">Refrescante</span>
+                        <span class="tag">Tradicional</span>
+                    </div>
+                </article>
+                <article class="comida-card">
+                    <div class="comida-icon">🍋</div>
+                    <h3 class="comida-nombre">Emoliente</h3>
+                    <div class="comida-rating">⭐⭐⭐⭐</div>
+                    <p class="comida-descripcion">
+                        Infusión caliente de cebada, hierbas medicinales, linaza y limón. Bebida
+                        popular en las noches limeñas.
+                    </p>
+                    <div class="comida-tags">
+                        <span class="tag">Caliente</span>
+                        <span class="tag">Herbal</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+</div>

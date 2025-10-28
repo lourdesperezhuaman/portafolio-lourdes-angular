@@ -1,0 +1,213 @@
+<header class="header">
+    <div class="header-container">
+        <img src="img/perfil.jpg" alt="Foto de perfil" class="header-profile">
+        <div class="header-info">
+            <!-- Usando el pipe para transformar el texto a mayúsculas -->
+            <h1 class="header-title">{{ 'sobre mí' | textoTransformar:'mayusculas' }}</h1>
+            <p class="header-subtitle">Conoce más sobre mi historia y mis habilidades</p>
+        </div>
+    </div>
+</header>
+
+<div class="content-wrapper">
+    <aside class="aside">
+        <div class="aside-section">
+            <h3 class="aside-title">Navegación</h3>
+            <ul class="aside-list">
+                <li><a (click)="scroll('biografia')" class="aside-link">Biografía</a></li>
+                <li><a (click)="scroll('habilidades')" class="aside-link">Habilidades</a></li>
+                <li><a (click)="scroll('educacion')" class="aside-link">Educación</a></li>
+                <li><a (click)="scroll('intereses')" class="aside-link">Intereses</a></li>
+            </ul>
+        </div>
+        <div class="aside-section">
+            <h3 class="aside-title">Enlaces Rápidos</h3>
+            <ul class="aside-list">
+                <li><a routerLink="/" class="aside-link">Volver al Inicio</a></li>
+                <li><a routerLink="/contacto" class="aside-link">Contactarme</a></li>
+                <li><a routerLink="/galeria" class="aside-link">Ver Galería</a></li>
+            </ul>
+        </div>
+    </aside>
+    
+    <main class="main">
+        <section id="biografia" class="sobre-section">
+            <div class="section-header">
+                <h2 class="section-title">Mi Biografía</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="biografia-content">
+                <div class="biografia-text">
+                    <p class="texto-destacado">
+                        ¡Hola! Soy un estudiante universitario apasionado por la tecnología y el aprendizaje
+                        continuo.
+                    </p>
+                    <p>
+                        Desde pequeño me ha fascinado el mundo de la programación y cómo la tecnología puede
+                        transformar la vida de las personas. Actualmente estoy cursando mi carrera universitaria
+                        y cada día descubro nuevas formas de aplicar mis conocimientos en proyectos reales.
+                    </p>
+                    <p>
+                        Me considero una persona curiosa, dedicada y siempre dispuesta a enfrentar nuevos desafíos.
+                        Disfruto trabajar en equipo, aprender de los demás y compartir mis conocimientos con quienes
+                        lo necesiten.
+                    </p>
+                    <p>
+                        Fuera del ámbito académico, me gusta mantenerme activo practicando deportes, explorando
+                        nuevas comidas y culturas, y dedicando tiempo a mis hobbies favoritos.
+                    </p>
+                </div>
+                <div class="biografia-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">2+</div>
+                        <div class="stat-label">Años de Estudio</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Dedicación</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="habilidades" class="sobre-section">
+            <div class="section-header">
+                <h2 class="section-title">Mis Habilidades</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="habilidades-grid">
+                <div class="habilidad-categoria">
+                    <h3 class="categoria-title">Desarrollo Web</h3>
+                    <div class="habilidad-item">
+                        <div class="habilidad-info">
+                            <span class="habilidad-nombre">HTML</span>
+                            <span class="habilidad-porcentaje">5%</span>
+                        </div>
+                        <div class="habilidad-barra">
+                            <div class="habilidad-progreso" style="width: 5%"></div>
+                        </div>
+                    </div>
+                    <div class="habilidad-item">
+                        <div class="habilidad-info">
+                            <span class="habilidad-nombre">CSS</span>
+                            <span class="habilidad-porcentaje">5%</span>
+                        </div>
+                        <div class="habilidad-barra">
+                            <div class="habilidad-progreso" style="width: 5%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="habilidad-categoria">
+                    <h3 class="categoria-title">Programación</h3>
+                    <div class="habilidad-item">
+                        <div class="habilidad-info">
+                            <span class="habilidad-nombre">Python</span>
+                            <span class="habilidad-porcentaje">10%</span>
+                        </div>
+                        <div class="habilidad-barra">
+                            <div class="habilidad-progreso" style="width: 10%"></div>
+                        </div>
+                    </div>
+                    <div class="habilidad-item">
+                        <div class="habilidad-info">
+                            <span class="habilidad-nombre">Java</span>
+                            <span class="habilidad-porcentaje">10%</span>
+                        </div>
+                        <div class="habilidad-barra">
+                            <div class="habilidad-progreso" style="width: 10%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="habilidad-categoria">
+                    <h3 class="categoria-title">Herramientas</h3>
+                    <div class="habilidad-item">
+                        <div class="habilidad-info">
+                            <span class="habilidad-nombre">Git & GitHub</span>
+                            <span class="habilidad-porcentaje">10%</span>
+                        </div>
+                        <div class="habilidad-barra">
+                            <div class="habilidad-progreso" style="width: 10%"></div>
+                        </div>
+                    </div>
+                    <div class="habilidad-item">
+                        <div class="habilidad-info">
+                            <span class="habilidad-nombre">VS Code</span>
+                            <span class="habilidad-porcentaje">10%</span>
+                        </div>
+                        <div class="habilidad-barra">
+                            <div class="habilidad-progreso" style="width: 10%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="educacion" class="sobre-section">
+            <div class="section-header">
+                <h2 class="section-title">Educación</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="educacion-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-fecha">2016 - 2022</span>
+                        <h3 class="timeline-titulo">Educación Secundaria</h3>
+                        <p class="timeline-descripcion">
+                            Finalicé mis estudios secundarios con mención honorífica. Participé activamente
+                            en olimpiadas de matemáticas y competencias de programación.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-fecha">2022 - Actualidad</span>
+                        <h3 class="timeline-titulo">Universidad - Ingeniería de Sistemas</h3>
+                        <p class="timeline-descripcion">
+                            Cursando la carrera de Ingeniería de Sistemas.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- SECCIÓN DE INTERESES CON *ngFor y *ngIf -->
+        <section id="intereses" class="sobre-section">
+            <div class="section-header">
+                <!-- Usando el pipe para capitalizar -->
+                <h2 class="section-title">{{ 'mis intereses' | textoTransformar:'capitalizar' }}</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <!-- Botón para filtrar intereses destacados (usando *ngIf) -->
+            <div style="text-align: center; margin-bottom: 2rem;">
+                <button (click)="alternarDestacados()" class="btn-filtro">
+                    {{ mostrarSoloDestacados ? 'Mostrar Todos' : 'Mostrar Solo Destacados' }}
+                </button>
+            </div>
+
+            <!-- *ngFor para iterar sobre los intereses -->
+            <div class="intereses-grid">
+                <div *ngFor="let interes of listaIntereses" 
+                     class="interes-card"
+                     [ngClass]="{'card-destacado': interes.destacado}"
+                     [ngStyle]="{'border-color': interes.destacado ? '#667eea' : '#e0e0e0'}">
+                    
+                    <div class="interes-icon">{{ interes.icono }}</div>
+                    
+                    <!-- *ngIf para mostrar una insignia si es destacado -->
+                    <span *ngIf="interes.destacado" class="insignia-destacado">⭐ Destacado</span>
+                    
+                    <h3 class="interes-titulo">{{ interes.titulo }}</h3>
+                    <p class="interes-descripcion">{{ interes.descripcion }}</p>
+                </div>
+            </div>
+
+            <!-- *ngIf para mostrar un mensaje cuando no hay intereses -->
+            <div *ngIf="listaIntereses.length === 0" class="mensaje-vacio">
+                <p>No hay intereses para mostrar</p>
+            </div>
+        </section>
+    </main>
+</div>

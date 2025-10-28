@@ -1,0 +1,395 @@
+<header class="header">
+    <div class="header-container">
+        <img src="img/perfil.jpg" alt="Foto de perfil" class="header-profile">
+        <div class="header-info">
+            <h1 class="header-title">Mis Deportes</h1>
+            <p class="header-subtitle">Manteniéndome activo y saludable</p>
+        </div>
+    </div>
+</header>
+<div class="content-wrapper">
+    <aside class="aside">
+        <div class="aside-section">
+            <h3 class="aside-title">Categorías</h3>
+            <ul class="aside-list">
+            <li><a (click)="scroll('principales')" class="aside-link">Deportes Principales</a></li>
+            <li><a (click)="scroll('recreativos')" class="aside-link">Recreativos</a></li>
+            <li><a (click)="scroll('rutina')" class="aside-link">Mi Rutina</a></li>
+            <li><a (click)="scroll('logros')" class="aside-link">Logros</a></li>
+            </ul>
+        </div>
+        <div class="aside-section">
+            <h3 class="aside-title">Estadísticas</h3>
+            <div class="stat-box">
+                <div class="stat-item">
+                    <span class="stat-value">5</span>
+                    <span class="stat-label">Horas/Semana</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">3</span>
+                    <span class="stat-label">Deportes Activos</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">4</span>
+                    <span class="stat-label">Años Practicando</span>
+                </div>
+            </div>
+        </div>
+        <div class="aside-section">
+            <h3 class="aside-title">Enlaces Rápidos</h3>
+            <ul class="aside-list">
+                <li><a href="" class="aside-link">Volver al Inicio</a></li>
+                <li><a href="/hobbies" class="aside-link">Ver Hobbies</a></li>
+            </ul>
+        </div>
+    </aside>
+    <main class="main">
+        <section class="deportes-intro">
+            <h2 class="intro-title">⚽ Mi Pasión por el Deporte</h2>
+            <p class="intro-text">
+                El deporte es una parte fundamental de mi vida. Me ayuda a mantenerme en forma,
+                despejar la mente después de largas horas de estudio y conectar con amigos.
+                Aquí comparto los deportes que practico regularmente y cómo me mantienen activo y saludable.
+            </p>
+        </section>
+        <section id="principales" class="deporte-section">
+            <div class="section-header">
+                <h2 class="section-title">🏆 Deportes Principales</h2>
+                <div class="section-divider"></div>
+                <p class="section-descripcion">Los deportes que practico regularmente</p>
+            </div>
+            <div class="deportes-grid">
+                <article class="deporte-card destacado">
+                    <div class="deporte-badge">⭐ Favorito</div>
+                    <div class="deporte-header">
+                        <div class="deporte-icon">⚽</div>
+                        <div class="deporte-info-header">
+                            <h3 class="deporte-nombre">Fútbol</h3>
+                            <div class="deporte-nivel">
+                                <span class="nivel-label">Nivel:</span>
+                                <div class="nivel-barras">
+                                    <span class="barra active"></span>
+                                    <span class="barra active"></span>
+                                    <span class="barra active"></span>
+                                    <span class="barra active"></span>
+                                    <span class="barra"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="deporte-descripcion">
+                        Mi deporte favorito desde la infancia. Juego como mediocampista y me encanta
+                        organizar el juego del equipo. Practico 2-3 veces por semana con amigos de
+                        la universidad en el campo deportivo del campus.
+                    </p>
+                    <div class="deporte-detalles">
+                        <div class="detalle-item">
+                            <span class="detalle-icon">📅</span>
+                            <span class="detalle-texto">3 veces/semana</span>
+                        </div>
+                        <div class="detalle-item">
+                            <span class="detalle-icon">⏱️</span>
+                            <span class="detalle-texto">2 horas/sesión</span>
+                        </div>
+                        <div class="detalle-item">
+                            <span class="detalle-icon">👥</span>
+                            <span class="detalle-texto">Equipo 11 vs 11</span>
+                        </div>
+                    </div>
+                    <div class="deporte-beneficios">
+                        <h4 class="beneficios-titulo">Beneficios:</h4>
+                        <ul class="beneficios-lista">
+                            <li>Mejora la resistencia cardiovascular</li>
+                            <li>Desarrolla trabajo en equipo</li>
+                            <li>Aumenta la coordinación y agilidad</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="deporte-card">
+                    <div class="deporte-header">
+                        <div class="deporte-icon">🏀</div>
+                        <div class="deporte-info-header">
+                            <h3 class="deporte-nombre">Básquetbol</h3>
+                            <div class="deporte-nivel">
+                                <span class="nivel-label">Nivel:</span>
+                                <div class="nivel-barras">
+                                    <span class="barra active"></span>
+                                    <span class="barra active"></span>
+                                    <span class="barra active"></span>
+                                    <span class="barra"></span>
+                                    <span class="barra"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="deporte-descripcion">
+                        Me gusta jugar como escolta. El básquetbol me ayuda a mejorar mi explosividad
+                        y velocidad. Lo practico principalmente los fines de semana en la cancha del
+                        barrio con amigos.
+                    </p>
+                    <div class="deporte-detalles">
+                        <div class="detalle-item">
+                            <span class="detalle-icon">📅</span>
+                            <span class="detalle-texto">2 veces/semana</span>
+                        </div>
+                        <div class="detalle-item">
+                            <span class="detalle-icon">⏱️</span>
+                            <span class="detalle-texto">1.5 horas/sesión</span>
+                        </div>
+                        <div class="detalle-item">
+                            <span class="detalle-icon">👥</span>
+                            <span class="detalle-texto">Equipo 5 vs 5</span>
+                        </div>
+                    </div>
+                    <div class="deporte-beneficios">
+                        <h4 class="beneficios-titulo">Beneficios:</h4>
+                        <ul class="beneficios-lista">
+                            <li>Fortalece piernas y core</li>
+                            <li>Mejora reflejos y coordinación</li>
+                            <li>Desarrolla pensamiento estratégico</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="deporte-card">
+                    <div class="deporte-header">
+                        <div class="deporte-icon">🏃</div>
+                        <div class="deporte-info-header">
+                            <h3 class="deporte-nombre">Running</h3>
+                            <div class="deporte-nivel">
+                                <span class="nivel-label">Nivel:</span>
+                                <div class="nivel-barras">
+                                    <span class="barra active"></span>
+                                    <span class="barra active"></span>
+                                    <span class="barra active"></span>
+                                    <span class="barra active"></span>
+                                    <span class="barra"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="deporte-descripcion">
+                        Salgo a correr temprano por las mañanas o al atardecer. Es mi momento de
+                        meditación activa donde puedo despejar la mente mientras trabajo mi resistencia.
+                        Suelo correr entre 5-8 km por sesión.
+                    </p>
+                    <div class="deporte-detalles">
+                        <div class="detalle-item">
+                            <span class="detalle-icon">📅</span>
+                            <span class="detalle-texto">4 veces/semana</span>
+                        </div>
+                        <div class="detalle-item">
+                            <span class="detalle-icon">⏱️</span>
+                            <span class="detalle-texto">45 min/sesión</span>
+                        </div>
+                        <div class="detalle-item">
+                            <span class="detalle-icon">🎯</span>
+                            <span class="detalle-texto">5-8 km</span>
+                        </div>
+                    </div>
+                    <div class="deporte-beneficios">
+                        <h4 class="beneficios-titulo">Beneficios:</h4>
+                        <ul class="beneficios-lista">
+                            <li>Reduce el estrés y ansiedad</li>
+                            <li>Mejora la salud cardiovascular</li>
+                            <li>Aumenta la resistencia física</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section id="recreativos" class="deporte-section">
+            <div class="section-header">
+                <h2 class="section-title">🎯 Deportes Recreativos</h2>
+                <div class="section-divider"></div>
+                <p class="section-descripcion">Actividades ocasionales para variar</p>
+            </div>
+            <div class="recreativos-grid">
+                <div class="recreativo-card">
+                    <div class="recreativo-icon">🏊</div>
+                    <h3 class="recreativo-nombre">Natación</h3>
+                    <p class="recreativo-descripcion">
+                        Voy a la piscina ocasionalmente, especialmente en verano. Es excelente
+                        para trabajar todo el cuerpo y recuperarme de otras actividades.
+                    </p>
+                    <span class="frecuencia">Ocasional</span>
+                </div>
+                <div class="recreativo-card">
+                    <div class="recreativo-icon">🚴</div>
+                    <h3 class="recreativo-nombre">Ciclismo</h3>
+                    <p class="recreativo-descripcion">
+                        Salgo en bicicleta los fines de semana para explorar la ciudad y
+                        disfrutar del aire libre. Una forma divertida de ejercitarme.
+                    </p>
+                    <span class="frecuencia">Fines de semana</span>
+                </div>
+                <div class="recreativo-card">
+                    <div class="recreativo-icon">🏋️</div>
+                    <h3 class="recreativo-nombre">Gimnasio</h3>
+                    <p class="recreativo-descripcion">
+                        Asisto al gimnasio para complementar mi entrenamiento con pesas y
+                        máquinas. Me enfoco en fuerza y tonificación muscular.
+                    </p>
+                    <span class="frecuencia">2 veces/semana</span>
+                </div>
+                <div class="recreativo-card">
+                    <div class="recreativo-icon">🏐</div>
+                    <h3 class="recreativo-nombre">Vóleibol</h3>
+                    <p class="recreativo-descripcion">
+                        Juego vóleibol en la playa o parques cuando hay oportunidad.
+                        Perfecto para pasar tiempo con amigos de forma activa.
+                    </p>
+                    <span class="frecuencia">Ocasional</span>
+                </div>
+            </div>
+        </section>
+        <section id="rutina" class="deporte-section">
+            <div class="section-header">
+                <h2 class="section-title">📅 Mi Rutina Semanal</h2>
+                <div class="section-divider"></div>
+                <p class="section-descripcion">Cómo distribuyo mi actividad física</p>
+            </div>
+            <div class="rutina-container">
+                <div class="dia-card">
+                    <div class="dia-header">
+                        <h4 class="dia-nombre">Lunes</h4>
+                    </div>
+                    <div class="dia-actividades">
+                        <div class="actividad">
+                            <span class="actividad-hora">07:00 AM</span>
+                            <span class="actividad-deporte">🏃 Running - 6km</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="dia-card">
+                    <div class="dia-header">
+                        <h4 class="dia-nombre">Martes</h4>
+                    </div>
+                    <div class="dia-actividades">
+                        <div class="actividad">
+                            <span class="actividad-hora">05:00 PM</span>
+                            <span class="actividad-deporte">⚽ Fútbol - Entrenamiento</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="dia-card">
+                    <div class="dia-header">
+                        <h4 class="dia-nombre">Miércoles</h4>
+                    </div>
+                    <div class="dia-actividades">
+                        <div class="actividad">
+                            <span class="actividad-hora">06:30 AM</span>
+                            <span class="actividad-deporte">🏃 Running - 5km</span>
+                        </div>
+                        <div class="actividad">
+                            <span class="actividad-hora">06:00 PM</span>
+                            <span class="actividad-deporte">🏋️ Gimnasio</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="dia-card">
+                    <div class="dia-header">
+                        <h4 class="dia-nombre">Jueves</h4>
+                    </div>
+                    <div class="dia-actividades">
+                        <div class="actividad">
+                            <span class="actividad-hora">05:00 PM</span>
+                            <span class="actividad-deporte">🏀 Básquetbol</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="dia-card">
+                    <div class="dia-header">
+                        <h4 class="dia-nombre">Viernes</h4>
+                    </div>
+                    <div class="dia-actividades">
+                        <div class="actividad">
+                            <span class="actividad-hora">07:00 AM</span>
+                            <span class="actividad-deporte">🏃 Running - 8km</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="dia-card destacado-dia">
+                    <div class="dia-header">
+                        <h4 class="dia-nombre">Sábado</h4>
+                    </div>
+                    <div class="dia-actividades">
+                        <div class="actividad">
+                            <span class="actividad-hora">10:00 AM</span>
+                            <span class="actividad-deporte">⚽ Fútbol - Partido</span>
+                        </div>
+                        <div class="actividad">
+                            <span class="actividad-hora">04:00 PM</span>
+                            <span class="actividad-deporte">🚴 Ciclismo</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="dia-card">
+                    <div class="dia-header">
+                        <h4 class="dia-nombre">Domingo</h4>
+                    </div>
+                    <div class="dia-actividades">
+                        <div class="actividad descanso">
+                            <span class="actividad-deporte">😴 Descanso / Recuperación</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="logros" class="deporte-section">
+            <div class="section-header">
+                <h2 class="section-title">🏅 Logros y Metas</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="logros-container">
+                <div class="logros-column">
+                    <h3 class="column-titulo">✅ Logros Alcanzados</h3>
+                    <div class="logro-item completado">
+                        <span class="logro-icono">🏆</span>
+                        <div class="logro-info">
+                            <h4 class="logro-titulo">Torneo Universitario</h4>
+                            <p class="logro-descripcion">2do lugar en torneo de fútbol interfacultades 2024</p>
+                        </div>
+                    </div>
+                    <div class="logro-item completado">
+                        <span class="logro-icono">🎯</span>
+                        <div class="logro-info">
+                            <h4 class="logro-titulo">Primera 10K</h4>
+                            <p class="logro-descripcion">Completé mi primera carrera de 10 kilómetros</p>
+                        </div>
+                    </div>
+                    <div class="logro-item completado">
+                        <span class="logro-icono">💪</span>
+                        <div class="logro-info">
+                            <h4 class="logro-titulo">Consistencia</h4>
+                            <p class="logro-descripcion">6 meses consecutivos de ejercicio regular</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="logros-column">
+                    <h3 class="column-titulo">🎯 Metas 2025</h3>
+                    <div class="logro-item pendiente">
+                        <span class="logro-icono">🏃</span>
+                        <div class="logro-info">
+                            <h4 class="logro-titulo">Media Maratón</h4>
+                            <p class="logro-descripcion">Completar una carrera de 21 kilómetros</p>
+                        </div>
+                    </div>
+                    <div class="logro-item pendiente">
+                        <span class="logro-icono">⚽</span>
+                        <div class="logro-info">
+                            <h4 class="logro-titulo">Campeonato</h4>
+                            <p class="logro-descripcion">Ganar el torneo universitario de fútbol</p>
+                        </div>
+                    </div>
+                    <div class="logro-item pendiente">
+                        <span class="logro-icono">🏋️</span>
+                        <div class="logro-info">
+                            <h4 class="logro-titulo">Fuerza</h4>
+                            <p class="logro-descripcion">Aumentar mi fuerza general en 20%</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</div>

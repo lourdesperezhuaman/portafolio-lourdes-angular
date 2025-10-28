@@ -1,0 +1,537 @@
+.deportes-intro {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 2.5rem;
+    border-radius: 15px;
+    margin-bottom: 3rem;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.intro-title {
+    font-size: 2.2rem;
+    color: #fff;
+    margin-bottom: 1rem;
+    font-weight: 700;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.intro-text {
+    font-size: 1.1rem;
+    color: #fff;
+    line-height: 1.8;
+    opacity: 0.95;
+}
+
+.stat-box {
+    background-color: white;
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.stat-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.stat-item:first-child {
+    padding-top: 0;
+}
+
+.stat-value {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #667eea;
+    line-height: 1;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 0.3rem;
+    text-align: center;
+}
+
+.deporte-section {
+    margin-bottom: 4rem;
+}
+
+.section-header {
+    margin-bottom: 2.5rem;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.section-divider {
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    margin: 0 auto 1rem;
+    border-radius: 2px;
+}
+
+.section-descripcion {
+    font-size: 1.1rem;
+    color: #666;
+    font-style: italic;
+}
+
+.deportes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.deporte-card {
+    background-color: #fff;
+    border: 2px solid #e0e0e0;
+    border-radius: 15px;
+    padding: 2rem;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.deporte-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(102, 126, 234, 0.1), transparent);
+    transition: left 0.5s ease;
+}
+
+.deporte-card:hover::before {
+    left: 100%;
+}
+
+.deporte-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+    border-color: #667eea;
+}
+
+.deporte-card.destacado {
+    border-color: #667eea;
+    background: linear-gradient(135deg, #fff 0%, #f5f7ff 100%);
+}
+
+.deporte-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 0.4rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(102, 126, 234, 0.4);
+}
+
+.deporte-header {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.deporte-icon {
+    font-size: 4rem;
+    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.1));
+    transition: transform 0.3s ease;
+}
+
+.deporte-card:hover .deporte-icon {
+    transform: scale(1.1) rotate(5deg);
+}
+
+.deporte-info-header {
+    flex: 1;
+}
+
+.deporte-nombre {
+    font-size: 1.8rem;
+    color: #2c3e50;
+    margin-bottom: 0.8rem;
+    font-weight: 600;
+}
+
+.deporte-nivel {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.nivel-label {
+    font-size: 0.9rem;
+    color: #666;
+    font-weight: 500;
+}
+
+.nivel-barras {
+    display: flex;
+    gap: 0.3rem;
+}
+
+.barra {
+    width: 25px;
+    height: 8px;
+    background-color: #e0e0e0;
+    border-radius: 2px;
+    transition: background-color 0.3s ease;
+}
+
+.barra.active {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.deporte-descripcion {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+    font-size: 1.05rem;
+}
+
+.deporte-detalles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    padding: 1.5rem;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+}
+
+.detalle-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.detalle-icon {
+    font-size: 1.3rem;
+}
+
+.detalle-texto {
+    font-size: 0.95rem;
+    color: #555;
+    font-weight: 500;
+}
+
+.deporte-beneficios {
+    background-color: #f0f4ff;
+    padding: 1.5rem;
+    border-radius: 10px;
+    border-left: 4px solid #667eea;
+}
+
+.beneficios-titulo {
+    font-size: 1.1rem;
+    color: #2c3e50;
+    margin-bottom: 0.8rem;
+    font-weight: 600;
+}
+
+.beneficios-lista {
+    list-style: none;
+    padding-left: 0;
+}
+
+.beneficios-lista li {
+    padding-left: 1.5rem;
+    position: relative;
+    margin-bottom: 0.5rem;
+    color: #555;
+    font-size: 0.95rem;
+}
+
+.beneficios-lista li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #667eea;
+    font-weight: bold;
+}
+
+.recreativos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.recreativo-card {
+    background-color: #fff;
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 1.5rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.recreativo-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    border-color: #667eea;
+}
+
+.recreativo-icon {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.recreativo-nombre {
+    font-size: 1.3rem;
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.recreativo-descripcion {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+}
+
+.frecuencia {
+    display: inline-block;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.rutina-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 1.5rem;
+}
+
+.dia-card {
+    background-color: #fff;
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.dia-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    border-color: #667eea;
+}
+
+.dia-card.destacado-dia {
+    border-color: #667eea;
+    background: linear-gradient(135deg, #fff 0%, #f5f7ff 100%);
+}
+
+.dia-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+.dia-nombre {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+.dia-actividades {
+    padding: 1rem;
+}
+
+.actividad {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    padding: 0.8rem;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    margin-bottom: 0.8rem;
+    border-left: 3px solid #667eea;
+}
+
+.actividad:last-child {
+    margin-bottom: 0;
+}
+
+.actividad.descanso {
+    background-color: #fff4e6;
+    border-left-color: #ff9800;
+}
+
+.actividad-hora {
+    font-size: 0.85rem;
+    color: #667eea;
+    font-weight: 600;
+}
+
+.actividad-deporte {
+    font-size: 0.95rem;
+    color: #2c3e50;
+    font-weight: 500;
+}
+
+.logros-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.logros-column {
+    background-color: #f8f9fa;
+    padding: 2rem;
+    border-radius: 15px;
+    border: 2px solid #e0e0e0;
+}
+
+.column-titulo {
+    font-size: 1.5rem;
+    color: #2c3e50;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.logro-item {
+    display: flex;
+    gap: 1rem;
+    padding: 1.5rem;
+    background-color: white;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    border: 2px solid #e0e0e0;
+    transition: all 0.3s ease;
+}
+
+.logro-item:last-child {
+    margin-bottom: 0;
+}
+
+.logro-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.logro-item.completado {
+    border-left: 4px solid #4caf50;
+}
+
+.logro-item.pendiente {
+    border-left: 4px solid #ff9800;
+}
+
+.logro-icono {
+    font-size: 2.5rem;
+    flex-shrink: 0;
+}
+
+.logro-info {
+    flex: 1;
+}
+
+.logro-titulo {
+    font-size: 1.2rem;
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.logro-descripcion {
+    color: #666;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+.motivacion-box {
+    background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+    padding: 2.5rem;
+    border-radius: 15px;
+    text-align: center;
+    margin-top: 3rem;
+    box-shadow: 0 4px 15px rgba(168, 237, 234, 0.3);
+}
+
+.motivacion-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.motivacion-titulo {
+    font-size: 1.8rem;
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.motivacion-texto {
+    font-size: 1.15rem;
+    color: #555;
+    line-height: 1.8;
+    max-width: 800px;
+    margin: 0 auto 1rem;
+    font-style: italic;
+}
+
+.motivacion-firma {
+    font-size: 1rem;
+    color: #666;
+    font-weight: 600;
+}   
+
+.deporte-card:hover .deporte-icon {
+    animation: pulse 2s ease-in-out infinite;
+}
+
+.deporte-card {
+    cursor: pointer;
+}
+
+.deporte-card:active {
+    transform: translateY(-5px) scale(0.98);
+}
+
+.recreativo-card:active {
+    transform: translateY(-3px) scale(0.98);
+}
+
+.deporte-card::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    bottom: -50%;
+    left: -50%;
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.3) 50%, rgba(255, 255, 255, 0) 100%);
+    transform: rotate(45deg) translateX(-100%);
+    transition: transform 0.6s ease;
+    pointer-events: none;
+}
+
+.deporte-card:hover::after {
+    transform: rotate(45deg) translateX(100%);
+}

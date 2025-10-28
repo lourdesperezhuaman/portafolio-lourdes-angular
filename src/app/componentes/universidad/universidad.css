@@ -1,0 +1,194 @@
+/* Introducción */
+.universidad-intro {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 2.5rem;
+    border-radius: 15px;
+    margin-bottom: 3rem;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.intro-title {
+    font-size: 2.2rem;
+    color: #fff;
+    margin-bottom: 1rem;
+    font-weight: 700;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.intro-text {
+    font-size: 1.1rem;
+    color: #fff;
+    line-height: 1.8;
+    opacity: 0.95;
+}
+
+/* Sección Universidad */
+.universidad-section {
+    margin-bottom: 4rem;
+    padding-top: 2rem;
+}
+
+.section-header {
+    margin-bottom: 2.5rem;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.section-divider {
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    margin: 0 auto 1rem;
+    border-radius: 2px;
+}
+
+.section-descripcion {
+    font-size: 1.1rem;
+    color: #666;
+    font-style: italic;
+}
+
+/* Horario Table */
+.horario-container {
+    overflow-x: auto;
+    margin: 0 -1rem;
+    padding: 0 1rem;
+}
+
+.horario-table {
+    width: 100%;
+    min-width: 800px;
+    border-collapse: separate;
+    border-spacing: 0;
+    background-color: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.horario-table thead {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.horario-table th {
+    padding: 1.2rem;
+    font-weight: 600;
+    text-align: center;
+    font-size: 1.05rem;
+}
+
+.horario-table th.hora-column {
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+.horario-table td {
+    padding: 0.5rem;
+    border: 1px solid #e0e0e0;
+    text-align: center;
+}
+
+.hora-cell {
+    background-color: #f8f9fa;
+    font-weight: 600;
+    color: #555;
+    font-size: 0.9rem;
+}
+
+.clase-cell {
+    padding: 0;
+    height: 80px;
+    vertical-align: middle;
+}
+
+.clase-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    padding: 0.8rem;
+    color: white;
+    font-weight: 500;
+    border-radius: 5px;
+}
+
+.clase-content strong {
+    font-size: 0.95rem;
+    margin-bottom: 0.3rem;
+}
+
+.clase-content span {
+    font-size: 0.85rem;
+    opacity: 0.9;
+}
+
+.vacio {
+    background-color: #fafafa;
+}
+
+/* Colores por materia */
+.clase-cell.programacion .clase-content {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.clase-cell.ia .clase-content {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.clase-cell.bd .clase-content {
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+}
+
+.clase-cell.ingsoft .clase-content {
+    background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+}
+
+.clase-cell.redes .clase-content {
+    background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+}
+
+.clase-cell.electivo .clase-content {
+    background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);
+}
+
+.info-box {
+    background-color: white;
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.info-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.8rem 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.info-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.info-item:first-child {
+    padding-top: 0;
+}
+
+.info-label {
+    font-size: 0.95rem;
+    color: #666;
+    font-weight: 500;
+}
+
+.info-value {
+    font-size: 1rem;
+    color: #4facfe;
+    font-weight: 700;
+}
